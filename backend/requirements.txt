@@ -1,0 +1,11 @@
+mediapipe==1.0.0
+opencv-python
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn[standard]
+python-dotenv
+groq>=0.31.0
+httpx
+requests

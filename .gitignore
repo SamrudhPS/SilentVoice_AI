@@ -1,0 +1,128 @@
+# =============================================================================
+# SilentVoice_AI — root .gitignore (public GitHub safe)
+# =============================================================================
+
+# ----- Secrets & credentials (NEVER commit) -----
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.env
+!.env.example
+credentials.json
+**/credentials.json
+service-account*.json
+**/service-account*.json
+firebase-adminsdk*.json
+**/firebase-adminsdk*.json
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+**/key.properties
+secrets/
+**/secrets/
+*.secret
+*_secret*
+*_SECRET*
+
+# ----- Python -----
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+
+# ----- Node / frontend -----
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+.vite/
+
+# ----- Flutter / Dart / Android -----
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/build/
+signbridge_app/build/
+**/coverage/
+**/android/.gradle/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/**/.cxx/
+**/*.iml
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# ----- Logs & temp -----
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tmp/
+.temp/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- ML model caches / large generated artifacts -----
+# Geometry / RF classifier is regenerable via train_geometry.py
+backend/models/*.joblib
+backend/models/*.pkl
+backend/models/*.h5
+backend/models/*.onnx
+backend/models/*.tflite
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.task
+backend/models/*.pb
+# Keep the models directory itself
+!backend/models/.gitkeep
+# Recorded / training datasets
+backend/data/
+!backend/data/.gitkeep
+
+# Duplicate / legacy bundles (rebuild with npm run build)
+signbridge_www_bundle/
+
+# Coverage / test output
+coverage/
+.nyc_output/
+
+# OS / editor noise
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

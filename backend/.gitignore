@@ -1,0 +1,23 @@
+# Backend-local ignores (also covered by root .gitignore)
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+logs/
+
+# Regenerable models & datasets
+data/
+!data/.gitkeep
+models/*.joblib
+models/*.pkl
+models/*.task
+models/*.onnx
+models/*.tflite
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.pb
+!models/.gitkeep
